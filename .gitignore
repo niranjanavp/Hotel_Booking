@@ -1,0 +1,5 @@
+# Database credentials - VERY IMPORTANT
+db.php
+
+# IDE/Editor specific files
+.vscode/
